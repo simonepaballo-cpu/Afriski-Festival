@@ -35,21 +35,21 @@ nav a:hover{
 
 
 .container{
-    width:80%;
+    width:1ooopx;
     margin:auto;
     background:white;
     padding:20px;
 }
 
 
-table{
+.container table {
     width:100%;
     border-collapse:collapse;
 }
 
-th, td{
-    border:1px solid #ddd;
-    padding:10px;
+.container table, .container th, .container td{
+    border:1px solid #333;
+    padding:8px;
     text-align:left;
 }
 
@@ -58,6 +58,10 @@ th{
     color:white;
 }
 
+.container p, .container h1, .container nav {
+    font-size:16px;
+    line-height:1.5;
+}
 
 footer{
     background:#333;
